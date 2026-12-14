@@ -14,3 +14,15 @@ Add your tasks, track your progress, and celebrate every little achievement. Bec
 - 💚 Enjoy a clean, simple interface that keeps you focused.
 
 **Your study journey, one small step at a time.**
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- Local Storage
+
+## Live Demo
+https://harshitakadrolkar.github.io/my-todo-list/
+
+## Author
+Harshita Kadrolkar
